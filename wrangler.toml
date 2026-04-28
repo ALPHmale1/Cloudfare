@@ -1,0 +1,6 @@
+name = "n8n-worker-ai"
+main = "src/index.ts"
+compatibility_date = "2024-04-01"
+
+[ai]
+binding = "AI"
