@@ -1,0 +1,10 @@
+{
+  "name": "n8n-worker-ai",
+  "version": "1.0.0",
+  "devDependencies": {
+    "wrangler": "^4.85.0"
+  },
+  "scripts": {
+    "deploy": "wrangler deploy"
+  }
+}
